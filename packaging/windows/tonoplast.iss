@@ -1,5 +1,5 @@
 ; Inno Setup 6 installer script for Tonoplast Desktop (Windows x64)
-; Invoked by CI: ISCC.exe /DMyAppVersion=0.3.3 packaging\windows\tonoplast.iss
+; Invoked by CI: ISCC.exe /DMyAppVersion=0.3.7 packaging\windows\tonoplast.iss
 
 #ifndef MyAppVersion
   #define MyAppVersion "0.3.7"

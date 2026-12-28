@@ -58,7 +58,7 @@ def test_cli_validate_file_and_directory(tmp_path, capsys) -> None:
     assert main(["validate", str(empty_dir)]) == 1
 
 
-def test_cli_audit_demo_exports_five_sheet_workbook(tmp_path, capsys) -> None:
+def test_cli_audit_demo_exports_six_sheet_workbook(tmp_path, capsys) -> None:
     """`tonoplast audit --demo` runs the DuckDB pipeline and outputs the 6-sheet workbook."""
     demo_dir = tmp_path / "demo_raw"
     out_xlsx = tmp_path / "exports" / "pack.xlsx"

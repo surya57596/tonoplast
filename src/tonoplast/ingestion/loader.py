@@ -1749,7 +1749,7 @@ def export_table_template(
 
 
 def export_all_templates_xlsx(include_example_rows: bool = False) -> bytes:
-    """Build a multi-sheet XLSX starter workbook covering all 8 Tonoplast ingestion tables."""
+    """Build a multi-sheet XLSX starter workbook covering all 9 Tonoplast ingestion tables."""
     guide_rows = [
         {
             "upload_order": idx + 1,
